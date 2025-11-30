@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Papa John's - Sitio de Prueba</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #cc0000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #fff;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a {
+      text-decoration: none;
+      color: #cc0000;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg') center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.7);
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .contenedor {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .card h3 {
+      padding: 10px;
+      margin: 0;
+    }
+    .contacto {
+      margin-top: 30px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #fff;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Papa John's - Sitio Web de Prueba</h1>
+  </header>
+
+  <nav>
+    <a href="#productos">Menú</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#servicio">Servicio al Cliente</a>
+  </nav>
+
+  <section class="hero">
+    ¡Las mejores pizzas te esperan!
+  </section>
+
+  <div class="contenedor">
+    <h2 id="productos">Pizzas más populares</h2>
+
+    <div class="productos">
+      <div class="card">
+        <img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg" />
+        <h3>Pepperoni</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg" />
+        <h3>Hawaiana</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://images.pexels.com/photos/1435907/pexels-photo-1435907.jpeg" />
+        <h3>Super Deluxe</h3>
+      </div>
+    </div>
+
+    <div class="contacto" id="contacto">
+      <h2>Contacto</h2>
+      <p>Llámanos: <strong>+503 2222-3333</strong></p>
+      <p>WhatsApp: <strong>+503 7000-8000</strong></p>
+    </div>
+
+    <div class="contacto" id="servicio">
+      <h2>Servicio al Cliente</h2>
+      <p>Atendemos tus consultas y sugerencias las 24 horas.</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Papa John's (Sitio Web de Prueba) - Creado para Tarea Universitaria
+  </footer>
+</body>
+</html>
